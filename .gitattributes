@@ -1,0 +1,18 @@
+# Texto detectado automáticamente: LF en el repositorio y en el checkout.
+* text=auto eol=lf
+
+# Scripts de comandos de Windows: CRLF en el checkout.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binarios frecuentes: sin conversión de finales de línea.
+*.png binary -eol
+*.jpg binary -eol
+*.jpeg binary -eol
+*.gif binary -eol
+*.webp binary -eol
+*.ico binary -eol
+*.pdf binary -eol
+*.zip binary -eol
+*.pfx binary -eol
+*.p12 binary -eol

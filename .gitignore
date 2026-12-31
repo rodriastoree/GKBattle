@@ -1,0 +1,64 @@
+# Frontend y npm
+node_modules/
+dist/
+build/
+.vite/
+.npm/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+
+# .NET y Visual Studio
+bin/
+obj/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+.vs/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+
+# Variables y configuraciones locales con posibles secretos
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+appsettings.Local.json
+appsettings.*.local.json
+appsettings.*.Local.json
+appsettings.Secrets.json
+*.secret.json
+*.secrets.json
+credentials.json
+*.credentials.json
+*.pfx
+*.p12
+*.key
+*.private.pem
+id_rsa
+id_ed25519
+
+# Entornos privados de Bruno; las colecciones compartidas .bru siguen versionables
+*.local.bru
+*.private.bru
+bruno/**/environments/local.bru
+bruno/**/environments/private.bru
+
+# Cachés, archivos personales y temporales
+.cache/
+.history/
+.vscode/*.local.json
+.vscode/*.user.json
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.swp
+*.swo
+*~
+
+# Estas reglas no retiran del historial archivos sensibles ya versionados.
