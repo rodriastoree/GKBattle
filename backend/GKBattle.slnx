@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="tests/GKBattle.IntegrationTests/GKBattle.IntegrationTests.csproj" />
+    <Project Path="tests/GKBattle.UnitTests/GKBattle.UnitTests.csproj" />
+  </Folder>
+  <Project Path="GKBattle.API/GKBattle.API.csproj" />
+  <Project Path="GKBattle.BusinessLogic/GKBattle.BusinessLogic.csproj" />
+  <Project Path="GKBattle.DataAccess/GKBattle.DataAccess.csproj" />
+  <Project Path="GKBattle.Domain/GKBattle.Domain.csproj" />
+  <Project Path="GKBattle.Shared/GKBattle.Shared.csproj" />
+</Solution>

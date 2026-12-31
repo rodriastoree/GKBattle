@@ -1,0 +1,25 @@
+meta {
+  name: Get health
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{apiBaseUrl}}/api/health
+}
+
+tests {
+  test('returns HTTP 200', function () {
+    expect(res.getStatus()).to.equal(200);
+  });
+
+  test('returns JSON', function () {
+    expect(res.getHeader('content-type')).to.contain('application/json');
+  });
+
+  test('returns GKBattle health', function () {
+    const body = res.getBody();
+    expect(body.application).to.equal('GKBattle');
+    expect(body.status).to.equal('ok');
+  });
+}
